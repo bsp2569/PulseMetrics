@@ -1,0 +1,9 @@
+pandas
+numpy
+scipy
+statsmodels
+fastapi
+uvicorn
+streamlit
+requests
+pydantic
